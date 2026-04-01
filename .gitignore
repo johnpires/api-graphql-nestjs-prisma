@@ -1,0 +1,39 @@
+# Dependências
+node_modules/
+dist/
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Prisma — não commitar o banco SQLite local
+*.db
+*.db-journal
+
+# Upload local
+uploads/
+
+# Build
+*.js.map
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# NestJS
+.nestjs/
